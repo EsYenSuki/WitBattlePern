@@ -150,14 +150,6 @@ We welcome contributions, especially small improvements.
 - Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for a simple human-friendly guide.
 - Read [`agent.md`](./agent.md) if you are using an AI coding agent (or if you are an AI agent).
 
-Good beginner tasks:
-- improve UI text
-- fix bugs in push-up counting
-- improve status messages
-- clean up code
-- add small features to room/lobby pages
-- improve documentation
-
 ---
 
 ## Notes
