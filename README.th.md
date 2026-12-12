@@ -26,8 +26,6 @@ Push Battle คือเว็บแอปสำหรับ **แข่งข�
 - ซิงก์ผู้เล่นหลายคนแบบเรียลไทม์จริง
 - วิดีโอคอล WebRTC ระหว่างผู้เล่น 2 คนจริง
 - ซิงก์คะแนนระหว่างผู้เล่น
-- ระบบล็อกอิน/สมัครสมาชิก
-- ฐานข้อมูล
 - กติกาเกม/จับเวลาแบบสมบูรณ์
 
 ---
@@ -40,8 +38,6 @@ Push Battle คือเว็บแอปสำหรับ **แข่งข�
 - **Video call (เตรียมไว้):** WebRTC signaling placeholders
 - **Pose detection:** MediaPipe Pose (โหลดจาก CDN ในเบราว์เซอร์)
 - **Push-up classifier:** Tiny MLP model (`client/src/services/mlpModel.json`)
-
-ไม่มี UI framework และไม่มีฐานข้อมูล
 
 ---
 

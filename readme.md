@@ -26,8 +26,6 @@ Two players can create or join a room and compete in real time. Each player uses
 - Real multiplayer sync
 - Real WebRTC video call between two players
 - Score sync between players
-- Login/auth
-- Database
 - Final game rules/timer flow
 
 ---
@@ -40,8 +38,6 @@ Two players can create or join a room and compete in real time. Each player uses
 - **Video call (prepared):** WebRTC signaling placeholders
 - **Pose detection:** MediaPipe Pose (loaded from CDN in browser)
 - **Push-up classifier:** Tiny MLP model (`client/src/services/mlpModel.json`)
-
-No UI framework, no database.
 
 ---
 
